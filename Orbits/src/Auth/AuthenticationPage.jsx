@@ -14,7 +14,7 @@ const AuthenticationPage = () => {
 
     const navigate = useNavigate()
 
-    const API = 'http://localhost:1100/api'
+    const API = 'http://https://galaxy-mernstack2026.onrender.com/api'
 
     const handleSubmit = async (e) => {
         e.preventDefault()

@@ -21,7 +21,7 @@ const PersonalSpaceJournal = () => {
     const [category, setCategory] = useState("");
     const [editing, setEditing] = useState(false);
 
-    const API = 'http://localhost:1100/api/journals/';
+    const API = 'http://https://galaxy-mernstack2026.onrender.com/api/journals/';
 
     const getConfig = () => ({
         headers: {
@@ -42,7 +42,7 @@ const PersonalSpaceJournal = () => {
 
         fetchJournals();
 
-        const socket = io('http://localhost:1100', {
+        const socket = io('http://https://galaxy-mernstack2026.onrender.com', {
             auth: {
                 token: localStorage.getItem('token')
             }

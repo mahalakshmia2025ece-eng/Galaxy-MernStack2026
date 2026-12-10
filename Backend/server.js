@@ -21,7 +21,7 @@ const server = http.createServer(app);
 app.use(express.json());
 
 app.use(cors({
-    origin: 'http://localhost:5174',
+    origin: true,
     credentials: true
 }));
 
@@ -38,7 +38,7 @@ app.get('/', (req, res) => {
 
 const io = new Server(server, {
     cors: {
-        origin: 'http://localhost:5174',
+        origin: true,
         methods: ['GET', 'POST', 'PUT', 'DELETE'],
         credentials: true
     }
@@ -86,8 +86,8 @@ io.on('connection', (socket) => {
 const startServer = async () => {
     try {
         await connectDB();
-
-        server.listen(process.env.PORT || 1100, () => {
+        const PORT= process.env.PORT || 1100;
+        server.listen(PORT,'0.0.0.0', () => {
             console.log(
                 `CosmoVerse Server running on port ${process.env.PORT || 1100}`
             );
