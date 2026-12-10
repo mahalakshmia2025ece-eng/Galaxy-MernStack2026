@@ -1,4 +1,3 @@
-
 import React, { useEffect, useState } from 'react';
 import { Label } from '../components/ui/label';
 import { Button } from '../components/ui/button';
@@ -145,9 +144,13 @@ const PersonalSpaceJournal = () => {
                         Personal Space Journal
                     </h1>
 
+                    <br />
+
                     <p className="text-muted-foreground">
                         Record your thoughts, discoveries and space research.
                     </p>
+
+                    <br />
 
                 </div>
 
@@ -175,6 +178,8 @@ const PersonalSpaceJournal = () => {
                                 />
                             </div>
 
+                            <br />
+
                             <div className="space-y-2">
                                 <Label>Content</Label>
 
@@ -187,6 +192,8 @@ const PersonalSpaceJournal = () => {
                                 />
                             </div>
 
+                            <br />
+
                             <div className="space-y-2">
                                 <Label>Category</Label>
 
@@ -198,6 +205,8 @@ const PersonalSpaceJournal = () => {
                                     required
                                 />
                             </div>
+
+                            <br />
 
                             <div className="flex flex-wrap gap-3">
 
@@ -223,11 +232,15 @@ const PersonalSpaceJournal = () => {
 
                 </Card>
 
+                <br />
+
                 <div className="space-y-5">
 
                     <h2 className="text-2xl font-semibold">
                         My Journals
                     </h2>
+
+                    <br />
 
                     {journals.length === 0 ? (
 
@@ -277,6 +290,8 @@ const PersonalSpaceJournal = () => {
                                         <p className="text-sm text-muted-foreground">
                                             Category: {journal.category}
                                         </p>
+
+                                        <br />
 
                                         <div className="flex flex-wrap gap-3">
 
