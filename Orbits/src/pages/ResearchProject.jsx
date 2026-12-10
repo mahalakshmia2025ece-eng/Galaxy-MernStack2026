@@ -15,8 +15,8 @@ import {
     CardTitle
 } from '../components/ui/card';
 
-const API = 'http://https://galaxy-mernstack2026.onrender.com/api/research/';
-const SOCKET_URL = 'http://https://galaxy-mernstack2026.onrender.com';
+const API = 'https://galaxy-mernstack2026.onrender.com/api/research/';
+const SOCKET_URL = 'https://galaxy-mernstack2026.onrender.com';
 
 const ResearchProject = () => {
 

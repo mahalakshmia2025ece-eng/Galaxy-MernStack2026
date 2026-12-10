@@ -12,7 +12,7 @@ const PlanetAI = ({ planet }) => {
     const [loading, setLoading] = useState(false);
     const [error, setError] = useState('');
 
-    const API = 'http://https://galaxy-mernstack2026.onrender.com';
+    const API = https://galaxy-mernstack2026.onrender.com';
 
     const getAnswer = async (e) => {
         e.preventDefault();
