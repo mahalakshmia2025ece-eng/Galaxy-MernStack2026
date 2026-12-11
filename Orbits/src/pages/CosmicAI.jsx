@@ -154,17 +154,6 @@ const CosmicAI = () => {
 
               <div className="cosmic-message-content">
                 <p>{message.content}</p>
-
-                {message.sources?.length > 0 && (
-                  <div className="cosmic-sources">
-                    <strong>Sources:</strong>
-                    {message.sources.map((source, sourceIndex) => (
-                      <p key={sourceIndex}>
-                        📄 {source.filename} — Score: {source.score.toFixed(3)}
-                      </p>
-                    ))}
-                  </div>
-                )}
               </div>
             </div>
           ))}
