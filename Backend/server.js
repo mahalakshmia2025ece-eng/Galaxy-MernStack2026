@@ -14,7 +14,7 @@ const userRouter = require('./routes/userRouter');
 const journalRouter = require('./routes/journalRouter');
 const researchRouter = require('./routes/researchRouter');
 const aiRouter = require('./routes/aiRouter');
-
+const ragRouter = require('./routes/ragRouter');
 const app = express();
 const server = http.createServer(app);
 
@@ -31,7 +31,7 @@ app.use('/api', userRouter);
 app.use('/api/journals', journalRouter);
 app.use('/api/research', researchRouter);
 app.use('/chat', aiRouter);
-
+app.use('/api/rag', ragRouter);
 app.get('/', (req, res) => {
     res.send('CosmoVerse Backend is Running');
 });

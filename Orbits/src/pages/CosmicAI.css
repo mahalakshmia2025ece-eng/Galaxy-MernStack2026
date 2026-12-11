@@ -24,7 +24,7 @@
 
 .cosmic-chat-container {
   max-width: 950px;
-  height: 650px;
+  height: 750px;
   margin: auto;
   display: flex;
   flex-direction: column;
@@ -34,6 +34,68 @@
   overflow: hidden;
   box-shadow: 0 0 30px rgba(124, 58, 237, 0.15);
 }
+
+/* PDF UPLOAD */
+
+.cosmic-pdf-upload {
+  padding: 20px 25px;
+  border-bottom: 1px solid rgba(167, 139, 250, 0.2);
+}
+
+.cosmic-pdf-upload h3 {
+  color: #c4a5ff;
+  margin-bottom: 15px;
+}
+
+.cosmic-upload-controls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.cosmic-upload-controls input {
+  flex: 1;
+  min-width: 180px;
+  color: white;
+  padding: 10px;
+  background: #17122d;
+  border: 1px solid #59447f;
+  border-radius: 10px;
+}
+
+.cosmic-upload-controls button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #8054d6;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cosmic-upload-controls button:hover {
+  background: #986cf0;
+}
+
+.cosmic-upload-controls button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cosmic-upload-status {
+  margin-top: 12px;
+  color: #b8f5c5;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.cosmic-upload-status span {
+  color: #65e89a;
+  font-weight: bold;
+}
+
+/* CHAT MESSAGES */
 
 .cosmic-chat-messages {
   flex: 1;
@@ -73,9 +135,33 @@
   overflow-wrap: anywhere;
 }
 
+.cosmic-message-content p {
+  margin: 0;
+}
+
 .cosmic-message.user .cosmic-message-content {
   background: #6341a5;
 }
+
+.cosmic-sources {
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 13px;
+  color: #d5c4ff;
+}
+
+.cosmic-sources p {
+  margin-top: 6px;
+}
+
+.cosmic-loading {
+  color: #c4a5ff;
+  padding: 10px;
+  font-style: italic;
+}
+
+/* CHAT INPUT */
 
 .cosmic-chat-input {
   display: flex;
@@ -86,6 +172,7 @@
 
 .cosmic-chat-input input {
   flex: 1;
+  min-width: 0;
   padding: 14px;
   border-radius: 12px;
   outline: none;
@@ -109,13 +196,25 @@
   background: #986cf0;
 }
 
+.cosmic-chat-input button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* RESPONSIVE */
+
 @media (max-width: 600px) {
   .cosmic-ai-page {
     padding: 15px;
   }
 
+  .cosmic-ai-header h1 {
+    font-size: 30px;
+  }
+
   .cosmic-chat-container {
     height: 75vh;
+    min-height: 550px;
   }
 
   .cosmic-message-content {
@@ -124,5 +223,14 @@
 
   .cosmic-chat-input {
     padding: 12px;
+  }
+
+  .cosmic-upload-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cosmic-upload-controls button {
+    width: 100%;
   }
 }
