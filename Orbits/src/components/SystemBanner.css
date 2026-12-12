@@ -1,9 +1,12 @@
 
 .system-banner {
+    width: calc(100% - 30px);
     background-color: #10172e;
     color: white;
+
     padding: 20px;
     margin: 15px;
+
     border: 2px solid #6d28d9;
     border-radius: 12px;
 }
@@ -16,4 +19,3 @@
 .system-banner p {
     color: #d1d5db;
 }
-
