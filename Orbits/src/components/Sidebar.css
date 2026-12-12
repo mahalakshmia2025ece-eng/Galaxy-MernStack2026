@@ -2,11 +2,19 @@
 .sidebar {
     width: 250px;
     min-width: 250px;
-    min-height: 100vh;
+    height: 100vh;
     flex-shrink: 0;
     background-color: #10172e;
     padding: 20px;
     border-right: 2px solid #6d28d9;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-sizing: border-box;
 }
 
 .side-heading {
@@ -21,6 +29,7 @@
     flex-direction: column;
     gap: 10px;
     padding: 0;
+    margin: 0;
 }
 
 .side-links li {
@@ -45,4 +54,26 @@
 .side-links a.active {
     background-color: #6d28d9;
     color: white;
+}
+
+/* Sidebar scrollbar */
+.sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+    background: #10172e;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: #6d28d9;
+    border-radius: 10px;
+}
+
+/* Main content */
+.main-content {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    min-height: 100vh;
+    overflow-y: auto;
 }
